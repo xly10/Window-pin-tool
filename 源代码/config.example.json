@@ -1,0 +1,35 @@
+{
+  "_comment": "窗口置顶工具配置样例。程序首次运行时会在自己所在目录生成 config.json，字段与这里一致。改动后重启生效；面板里的开关会自动写回。",
+  "_tray_icon_说明": "托盘与面板图标。支持 .ico / .png / .jpg / .bmp / .gif；留空则用系统默认图标。相对路径按本目录解析，.ico 多尺寸最清晰。",
+  "hotkey": "Alt+T",
+  "hotkey_candidates": [
+    "Alt+T",
+    "Ctrl+Alt+T"
+  ],
+  "hotkey_auto_fallback": false,
+  "toast_ms": 2000,
+  "toast_ms_error": 3000,
+  "toast_ms_hotkey_fail": 5000,
+  "panel_geometry": "",
+  "panel_topmost": true,
+  "refresh_ms": 1500,
+  "tray_icon": "图标.ico",
+  "filter_show_own": true,
+  "filter_show_other": false,
+  "filter_expanded": true,
+  "autostart": false,
+  "excluded_classes": [
+    "Progman",
+    "WorkerW",
+    "Shell_TrayWnd",
+    "Shell_SecondaryTrayWnd",
+    "NotifyIconOverflowWindow",
+    "Windows.UI.Core.CoreWindow",
+    "ApplicationFrameWindow",
+    "TopmostToolHiddenWnd",
+    "TopmostToolToast",
+    "TaskListThumbnailWnd",
+    "ForegroundStaging",
+    "MultitaskingViewFrame"
+  ]
+}
